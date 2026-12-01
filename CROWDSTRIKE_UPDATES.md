@@ -1,13 +1,27 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-11-30 07:16:31 UTC
+**Last Updated:** 2026-12-01 01:31:06 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
+#### 1. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
+
+**📅 Published:** Nov 30, 2026 00:00:00-0800  
+**✍️ Authors:** Brett Shaw  
+
+**📝 Summary:** A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS
+- **✅ Solution:** A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS
+
+---
+
+#### 2. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
 
 **📅 Published:** Nov 25, 2026 00:00:00-0800  
 **✍️ Authors:** Ajit Sancheti  
@@ -21,7 +35,7 @@
 
 ---
 
-#### 2. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
+#### 3. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
 
 **📅 Published:** Nov 25, 2026 00:00:00-0800  
 **✍️ Authors:** Vanessa Villa  
@@ -34,7 +48,7 @@
 
 ---
 
-#### 3. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
+#### 4. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
 
 **📅 Published:** Nov 24, 2026 00:00:00-0800  
 **✍️ Authors:** Talha Ongun - Tom Hobson - Daniel Brown  
@@ -47,7 +61,7 @@
 
 ---
 
-#### 4. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
+#### 5. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
 
 **📅 Published:** Nov 19, 2026 00:00:00-0600  
 **✍️ Authors:** Suraj Sahu - Yuri Diogenes  
@@ -60,7 +74,7 @@
 
 ---
 
-#### 5. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
+#### 6. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
 
 **📅 Published:** Nov 19, 2026 00:00:00-0600  
 **✍️ Authors:** Sujay Doshi  
@@ -73,7 +87,7 @@
 
 ---
 
-#### 6. [CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/)
+#### 7. [CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/)
 
 **📅 Published:** Nov 18, 2026 00:00:00-0800  
 **✍️ Authors:** Ajit Sancheti  
@@ -87,7 +101,7 @@
 
 ---
 
-#### 7. [CrowdStrike Brings the Human Advantage to AI Detection and Response](https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/)
+#### 8. [CrowdStrike Brings the Human Advantage to AI Detection and Response](https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/)
 
 **📅 Published:** Nov 18, 2026 00:00:00-0600  
 **✍️ Authors:** Chris Bowie  
@@ -101,7 +115,7 @@
 
 ---
 
-#### 8. [Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models](https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/)
+#### 9. [Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models](https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/)
 
 **📅 Published:** Nov 16, 2026 00:00:00-0600  
 **✍️ Authors:** Donato Onofri - Paul Urian - Jonathan Bar Or  
@@ -115,7 +129,7 @@
 
 ---
 
-#### 9. [Inside Falcon AI Gateway: One Control Point for AI Traffic](https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/)
+#### 10. [Inside Falcon AI Gateway: One Control Point for AI Traffic](https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/)
 
 **📅 Published:** Nov 13, 2026 00:00:00-0600  
 **✍️ Authors:** Vanessa Villa  
@@ -125,19 +139,6 @@
 **🔍 Detailed Analysis:**
 
 - **✅ Solution:** Falcon AI Gateway, now generally available and included with Falcon Guardian, gives security and platform teams one place to govern how applications and workloads reach AI models
-
----
-
-#### 10. [CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/)
-
-**📅 Published:** Nov 12, 2026 00:00:00-0600  
-**✍️ Authors:** Ryan Terry  
-
-**📝 Summary:** IDC places CrowdStrike in the Leaders category of its inaugural MarketScape for Augmented Identity Security Solutions.
-
-**🔍 Detailed Analysis:**
-
-- **✅ Solution:** IDC places CrowdStrike in the Leaders category of its inaugural MarketScape for Augmented Identity Security Solutions
 
 ---
 

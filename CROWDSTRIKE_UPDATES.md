@@ -1,13 +1,52 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-01 01:31:06 UTC
+**Last Updated:** 2026-12-02 01:44:33 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
+#### 1. [Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/)
+
+**📅 Published:** Dec 01, 2026 00:00:00-0600  
+**✍️ Authors:** Vanessa Villa  
+
+**📝 Summary:** CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface
+- **✅ Solution:** CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface
+
+---
+
+#### 2. [How Session Token Theft Works and How CrowdStrike Stops It](https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/)
+
+**📅 Published:** Dec 01, 2026 00:00:00-0600  
+**✍️ Authors:** Hananel Livneh  
+
+**📝 Summary:** Session token theft enables adversaries to impersonate authenticated users without needing their passwords or additional MFA challenges.
+
+**🔍 Detailed Analysis:**
+
+
+---
+
+#### 3. [CrowdStrike Secures AI Agents and the AWS Workloads Behind Them](https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/)
+
+**📅 Published:** Dec 01, 2026 00:00:00-0600  
+**✍️ Authors:** Brett Shaw  
+
+**📝 Summary:** New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes.
+
+**🔍 Detailed Analysis:**
+
+- **✅ Solution:** New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes
+
+---
+
+#### 4. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
 
 **📅 Published:** Nov 30, 2026 00:00:00-0800  
 **✍️ Authors:** Brett Shaw  
@@ -21,7 +60,7 @@
 
 ---
 
-#### 2. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
+#### 5. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
 
 **📅 Published:** Nov 25, 2026 00:00:00-0800  
 **✍️ Authors:** Ajit Sancheti  
@@ -35,7 +74,7 @@
 
 ---
 
-#### 3. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
+#### 6. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
 
 **📅 Published:** Nov 25, 2026 00:00:00-0800  
 **✍️ Authors:** Vanessa Villa  
@@ -48,7 +87,7 @@
 
 ---
 
-#### 4. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
+#### 7. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
 
 **📅 Published:** Nov 24, 2026 00:00:00-0800  
 **✍️ Authors:** Talha Ongun - Tom Hobson - Daniel Brown  
@@ -61,7 +100,7 @@
 
 ---
 
-#### 5. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
+#### 8. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
 
 **📅 Published:** Nov 19, 2026 00:00:00-0600  
 **✍️ Authors:** Suraj Sahu - Yuri Diogenes  
@@ -74,7 +113,7 @@
 
 ---
 
-#### 6. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
+#### 9. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
 
 **📅 Published:** Nov 19, 2026 00:00:00-0600  
 **✍️ Authors:** Sujay Doshi  
@@ -87,7 +126,7 @@
 
 ---
 
-#### 7. [CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/)
+#### 10. [CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/)
 
 **📅 Published:** Nov 18, 2026 00:00:00-0800  
 **✍️ Authors:** Ajit Sancheti  
@@ -98,47 +137,6 @@
 
 - **✅ Solution:** CrowdStrike has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM)
 - **⏰ Timeline:** CrowdStrike has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM).
-
----
-
-#### 8. [CrowdStrike Brings the Human Advantage to AI Detection and Response](https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/)
-
-**📅 Published:** Nov 18, 2026 00:00:00-0600  
-**✍️ Authors:** Chris Bowie  
-
-**📝 Summary:** CrowdStrike Falcon Complete analysts and Falcon Adversary OverWatch threat hunters correlate AI activity with endpoint, identity, cloud, and SaaS telemetry to recognize suspicious patterns that may not be obvious from an isolated AI detection.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** CrowdStrike Falcon Complete analysts and Falcon Adversary OverWatch threat hunters correlate AI activity with endpoint, identity, cloud, and SaaS telemetry to recognize suspicious patterns that may no
-- **✅ Solution:** CrowdStrike Falcon Complete analysts and Falcon Adversary OverWatch threat hunters correlate AI activity with endpoint, identity, cloud, and SaaS telemetry to recognize suspicious patterns that may no
-
----
-
-#### 9. [Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models](https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/)
-
-**📅 Published:** Nov 16, 2026 00:00:00-0600  
-**✍️ Authors:** Donato Onofri - Paul Urian - Jonathan Bar Or  
-
-**📝 Summary:** CrowdStrike researchers developed a two-stage approach to protect model supply chains by detecting LoRA backdoored models before deployment.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
-- **✅ Solution:** CrowdStrike researchers developed a two-stage approach to protect model supply chains by detecting LoRA backdoored models before deployment
-
----
-
-#### 10. [Inside Falcon AI Gateway: One Control Point for AI Traffic](https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/)
-
-**📅 Published:** Nov 13, 2026 00:00:00-0600  
-**✍️ Authors:** Vanessa Villa  
-
-**📝 Summary:** Falcon AI Gateway, now generally available and included with Falcon Guardian, gives security and platform teams one place to govern how applications and workloads reach AI models.
-
-**🔍 Detailed Analysis:**
-
-- **✅ Solution:** Falcon AI Gateway, now generally available and included with Falcon Guardian, gives security and platform teams one place to govern how applications and workloads reach AI models
 
 ---
 

@@ -1,6 +1,57 @@
 [
   {
     "category": "main_blog",
+    "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
+    "published": "Dec 01, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface.",
+    "authors": [
+      "Vanessa Villa"
+    ],
+    "analysis": {
+      "issue": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface",
+      "solution": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+    "link": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+    "published": "Dec 01, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "Session token theft enables adversaries to impersonate authenticated users without needing their passwords or additional MFA challenges.",
+    "authors": [
+      "Hananel Livneh"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": null,
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+    "published": "Dec 01, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes.",
+    "authors": [
+      "Brett Shaw"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": "New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
     "published": "Nov 30, 2026 00:00:00-0800",
@@ -116,57 +167,6 @@
       "solution": "CrowdStrike has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM)",
       "cause": null,
       "timeline": "CrowdStrike has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM)."
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "CrowdStrike Brings the Human Advantage to AI Detection and Response",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/",
-    "published": "Nov 18, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "CrowdStrike Falcon Complete analysts and Falcon Adversary OverWatch threat hunters correlate AI activity with endpoint, identity, cloud, and SaaS telemetry to recognize suspicious patterns that may not be obvious from an isolated AI detection.",
-    "authors": [
-      "Chris Bowie"
-    ],
-    "analysis": {
-      "issue": "CrowdStrike Falcon Complete analysts and Falcon Adversary OverWatch threat hunters correlate AI activity with endpoint, identity, cloud, and SaaS telemetry to recognize suspicious patterns that may no",
-      "solution": "CrowdStrike Falcon Complete analysts and Falcon Adversary OverWatch threat hunters correlate AI activity with endpoint, identity, cloud, and SaaS telemetry to recognize suspicious patterns that may no",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models",
-    "link": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
-    "published": "Nov 16, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "CrowdStrike researchers developed a two-stage approach to protect model supply chains by detecting LoRA backdoored models before deployment.",
-    "authors": [
-      "Donato Onofri - Paul Urian - Jonathan Bar Or"
-    ],
-    "analysis": {
-      "issue": "Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models",
-      "solution": "CrowdStrike researchers developed a two-stage approach to protect model supply chains by detecting LoRA backdoored models before deployment",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Inside Falcon AI Gateway: One Control Point for AI Traffic",
-    "link": "https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/",
-    "published": "Nov 13, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "Falcon AI Gateway, now generally available and included with Falcon Guardian, gives security and platform teams one place to govern how applications and workloads reach AI models.",
-    "authors": [
-      "Vanessa Villa"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": "Falcon AI Gateway, now generally available and included with Falcon Guardian, gives security and platform teams one place to govern how applications and workloads reach AI models",
-      "cause": null,
-      "timeline": null
     }
   }
 ]

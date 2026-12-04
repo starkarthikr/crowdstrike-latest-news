@@ -1,13 +1,52 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-03 06:40:40 UTC
+**Last Updated:** 2026-12-04 07:38:20 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale](https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/)
+#### 1. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
+
+**📅 Published:** Dec 03, 2026 00:00:00-0600  
+**✍️ Authors:** Michael Devins  
+
+**📝 Summary:** Falcon for IT helps organizations discover cryptographic exposure, assess post-quantum readiness, and operationalize cryptographic change at scale.
+
+**🔍 Detailed Analysis:**
+
+
+---
+
+#### 2. [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
+
+**📅 Published:** Dec 03, 2026 00:00:00-0600  
+**✍️ Authors:** Anne Aarness - Chris Prall  
+
+**📝 Summary:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated.
+
+**🔍 Detailed Analysis:**
+
+- **✅ Solution:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated
+- **⏰ Timeline:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all ven
+
+---
+
+#### 3. [Beyond the Container: Securing Kubernetes from Audit Logs to Runtime](https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/)
+
+**📅 Published:** Dec 03, 2026 00:00:00-0600  
+**✍️ Authors:** Travis Lowe - Bogdan Trufanda - Suraj Sahu  
+
+**📝 Summary:** This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection.
+
+**🔍 Detailed Analysis:**
+
+- **✅ Solution:** This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection
+
+---
+
+#### 4. [How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale](https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/)
 
 **📅 Published:** Dec 02, 2026 00:00:00-0600  
 **✍️ Authors:** Viktor Losing - Yaron Cohen  
@@ -20,7 +59,7 @@
 
 ---
 
-#### 2. [CrowdStrike Secures AI Agents and the AWS Workloads Behind Them](https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/)
+#### 5. [CrowdStrike Secures AI Agents and the AWS Workloads Behind Them](https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/)
 
 **📅 Published:** Dec 01, 2026 00:00:00-0600  
 **✍️ Authors:** Brett Shaw  
@@ -33,7 +72,7 @@
 
 ---
 
-#### 3. [Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/)
+#### 6. [Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/)
 
 **📅 Published:** Dec 01, 2026 00:00:00-0600  
 **✍️ Authors:** Vanessa Villa  
@@ -47,7 +86,7 @@
 
 ---
 
-#### 4. [How Session Token Theft Works and How CrowdStrike Stops It](https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/)
+#### 7. [How Session Token Theft Works and How CrowdStrike Stops It](https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/)
 
 **📅 Published:** Dec 01, 2026 00:00:00-0600  
 **✍️ Authors:** Hananel Livneh  
@@ -59,7 +98,7 @@
 
 ---
 
-#### 5. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
+#### 8. [At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On](https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/)
 
 **📅 Published:** Nov 30, 2026 00:00:00-0800  
 **✍️ Authors:** Brett Shaw  
@@ -73,7 +112,7 @@
 
 ---
 
-#### 6. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
+#### 9. [Securing Employees&rsquo; AI Use Requires a Unified Architecture](https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/)
 
 **📅 Published:** Nov 25, 2026 00:00:00-0800  
 **✍️ Authors:** Vanessa Villa  
@@ -86,7 +125,7 @@
 
 ---
 
-#### 7. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
+#### 10. [CrowdStrike Accelerates the Shift to the Agentic SOC](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/)
 
 **📅 Published:** Nov 25, 2026 00:00:00-0600  
 **✍️ Authors:** Ajit Sancheti  
@@ -97,45 +136,6 @@
 
 - **✅ Solution:** CrowdStrike has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center (ISOC) Systems
 - **⏰ Timeline:** wdStrike has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center (ISOC) Systems.
-
----
-
-#### 8. [Reprioritizing Automated Leads with CrowdStrike Signal](https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/)
-
-**📅 Published:** Nov 24, 2026 00:00:00-0800  
-**✍️ Authors:** Talha Ongun - Tom Hobson - Daniel Brown  
-
-**📝 Summary:** Automated Leads now ranks every lead by how closely its activity resembles a real attack, not just by how unusual it is, so the leads that matter rise to the top of the queue.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** Automated Leads now ranks every lead by how closely its activity resembles a real attack, not just by how unusual it is, so the leads that matter rise to the top of the queue
-
----
-
-#### 9. [NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/)
-
-**📅 Published:** Nov 19, 2026 00:00:00-0600  
-**✍️ Authors:** Sujay Doshi  
-
-**📝 Summary:** The Falcon platform helps organizations identify exposed assets and detect post-exploitation activity related to NGINX2Root.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** The Falcon platform helps organizations identify exposed assets and detect post-exploitation activity related to NGINX2Root
-
----
-
-#### 10. [Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity](https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/)
-
-**📅 Published:** Nov 19, 2026 00:00:00-0600  
-**✍️ Authors:** Suraj Sahu - Yuri Diogenes  
-
-**📝 Summary:** The Falcon platform helps organizations understand their exposure and detect post-exploitation activity related to Java4Shell.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** The Falcon platform helps organizations understand their exposure and detect post-exploitation activity related to Java4Shell
 
 ---
 

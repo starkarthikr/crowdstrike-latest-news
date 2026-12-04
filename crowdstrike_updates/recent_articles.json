@@ -1,6 +1,57 @@
 [
   {
     "category": "main_blog",
+    "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
+    "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
+    "published": "Dec 03, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "Falcon for IT helps organizations discover cryptographic exposure, assess post-quantum readiness, and operationalize cryptographic change at scale.",
+    "authors": [
+      "Michael Devins"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": null,
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+    "published": "Dec 03, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated.",
+    "authors": [
+      "Anne Aarness - Chris Prall"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated",
+      "cause": null,
+      "timeline": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all ven"
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+    "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+    "published": "Dec 03, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection.",
+    "authors": [
+      "Travis Lowe - Bogdan Trufanda - Suraj Sahu"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": "This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
     "published": "Dec 02, 2026 00:00:00-0600",
@@ -116,57 +167,6 @@
       "solution": "CrowdStrike has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center (ISOC) Systems",
       "cause": null,
       "timeline": "wdStrike has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center (ISOC) Systems."
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
-    "link": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
-    "published": "Nov 24, 2026 00:00:00-0800",
-    "summary": "",
-    "ai_summary": "Automated Leads now ranks every lead by how closely its activity resembles a real attack, not just by how unusual it is, so the leads that matter rise to the top of the queue.",
-    "authors": [
-      "Talha Ongun - Tom Hobson - Daniel Brown"
-    ],
-    "analysis": {
-      "issue": "Automated Leads now ranks every lead by how closely its activity resembles a real attack, not just by how unusual it is, so the leads that matter rise to the top of the queue",
-      "solution": null,
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/",
-    "published": "Nov 19, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "The Falcon platform helps organizations identify exposed assets and detect post-exploitation activity related to NGINX2Root.",
-    "authors": [
-      "Sujay Doshi"
-    ],
-    "analysis": {
-      "issue": "The Falcon platform helps organizations identify exposed assets and detect post-exploitation activity related to NGINX2Root",
-      "solution": null,
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
-    "published": "Nov 19, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "The Falcon platform helps organizations understand their exposure and detect post-exploitation activity related to Java4Shell.",
-    "authors": [
-      "Suraj Sahu - Yuri Diogenes"
-    ],
-    "analysis": {
-      "issue": "The Falcon platform helps organizations understand their exposure and detect post-exploitation activity related to Java4Shell",
-      "solution": null,
-      "cause": null,
-      "timeline": null
     }
   }
 ]

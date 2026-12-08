@@ -1,6 +1,40 @@
 [
   {
     "category": "main_blog",
+    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+    "published": "Dec 07, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS.",
+    "authors": [
+      "Counter Adversary Operations"
+    ],
+    "analysis": {
+      "issue": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS",
+      "solution": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+    "published": "Dec 07, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "SGNL's continuous authorization technology is integrated into the Falcon platform, powering expanded modern privileged access and the upcoming Agentic Identity Provider.",
+    "authors": [
+      "Ryan Terry"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": null,
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
     "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
     "published": "Dec 04, 2026 00:00:00-0600",
@@ -131,40 +165,6 @@
     "analysis": {
       "issue": null,
       "solution": null,
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-    "published": "Nov 30, 2026 00:00:00-0800",
-    "summary": "",
-    "ai_summary": "A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS.",
-    "authors": [
-      "Brett Shaw"
-    ],
-    "analysis": {
-      "issue": "A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS",
-      "solution": "A new Falcon Cloud Security experience and capabilities help teams fix risk at the source, stop cloud attacks, and protect AI agents running on AWS",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Securing Employees&rsquo; AI Use Requires a Unified Architecture",
-    "link": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/",
-    "published": "Nov 25, 2026 00:00:00-0800",
-    "summary": "",
-    "ai_summary": "Falcon Guardian brings together complementary security mechanisms to deliver visibility, protection, and response across AI interactions and agent activity.",
-    "authors": [
-      "Vanessa Villa"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": "Falcon Guardian brings together complementary security mechanisms to deliver visibility, protection, and response across AI interactions and agent activity",
       "cause": null,
       "timeline": null
     }

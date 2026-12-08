@@ -1,6 +1,23 @@
 [
   {
     "category": "main_blog",
+    "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+    "published": "Dec 08, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes.",
+    "authors": [
+      "Chase Midler"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": "CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university secu",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
     "published": "Dec 07, 2026 00:00:00-0600",
@@ -148,23 +165,6 @@
     "analysis": {
       "issue": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface",
       "solution": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "How Session Token Theft Works and How CrowdStrike Stops It",
-    "link": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
-    "published": "Dec 01, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "Session token theft enables adversaries to impersonate authenticated users without needing their passwords or additional MFA challenges.",
-    "authors": [
-      "Hananel Livneh"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": null,
       "cause": null,
       "timeline": null
     }

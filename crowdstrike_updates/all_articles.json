@@ -1,6 +1,40 @@
 [
   {
     "category": "main_blog",
+    "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+    "published": "Dec 09, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike has been named a Market Shaper in the inaugural Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026, positioned in the upper-right quadrant in an assessment of 30 providers.",
+    "authors": [
+      "JJ Cranford"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": null,
+      "cause": null,
+      "timeline": "ket Quadrant for AI TRiSM Services as of November 2026, positioned in the upper-right quadrant in an assessment of 30 providers."
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+    "link": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+    "published": "Dec 09, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "ARTEX-enabled campaigns demonstrate how adversaries can scale their operations and adapt to defenses.",
+    "authors": [
+      "Thuy Nguyen"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": "A new white paper explains how defenders must respond",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
     "published": "Dec 08, 2026 00:00:00-0600",
@@ -133,40 +167,6 @@
       "solution": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated",
       "cause": null,
       "timeline": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all ven"
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
-    "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
-    "published": "Dec 03, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection.",
-    "authors": [
-      "Travis Lowe - Bogdan Trufanda - Suraj Sahu"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": "This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
-    "published": "Dec 02, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs.",
-    "authors": [
-      "Viktor Losing - Yaron Cohen"
-    ],
-    "analysis": {
-      "issue": "CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs",
-      "solution": null,
-      "cause": null,
-      "timeline": null
     }
   }
 ]

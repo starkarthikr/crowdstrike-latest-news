@@ -1,13 +1,39 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-09 03:29:02 UTC
+**Last Updated:** 2026-12-09 20:17:39 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+#### 1. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+
+**📅 Published:** Dec 09, 2026 00:00:00-0600  
+**✍️ Authors:** JJ Cranford  
+
+**📝 Summary:** CrowdStrike has been named a Market Shaper in the inaugural Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026, positioned in the upper-right quadrant in an assessment of 30 providers.
+
+**🔍 Detailed Analysis:**
+
+- **⏰ Timeline:** ket Quadrant for AI TRiSM Services as of November 2026, positioned in the upper-right quadrant in an assessment of 30 providers.
+
+---
+
+#### 2. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+
+**📅 Published:** Dec 09, 2026 00:00:00-0600  
+**✍️ Authors:** Thuy Nguyen  
+
+**📝 Summary:** ARTEX-enabled campaigns demonstrate how adversaries can scale their operations and adapt to defenses.
+
+**🔍 Detailed Analysis:**
+
+- **✅ Solution:** A new white paper explains how defenders must respond
+
+---
+
+#### 3. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Chase Midler  
@@ -20,7 +46,7 @@
 
 ---
 
-#### 2. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+#### 4. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Atul Tulshibagwale  
@@ -33,7 +59,7 @@
 
 ---
 
-#### 3. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+#### 5. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Falcon Exposure Management Team  
@@ -48,7 +74,7 @@
 
 ---
 
-#### 4. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
+#### 6. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -62,7 +88,7 @@
 
 ---
 
-#### 5. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
+#### 7. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Ryan Terry  
@@ -74,7 +100,7 @@
 
 ---
 
-#### 6. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
+#### 8. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
 
 **📅 Published:** Dec 04, 2026 00:00:00-0600  
 **✍️ Authors:** Bernard Beirne - Rona Kedmi  
@@ -87,7 +113,7 @@
 
 ---
 
-#### 7. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
+#### 9. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
 
 **📅 Published:** Dec 03, 2026 00:00:00-0600  
 **✍️ Authors:** Michael Devins  
@@ -99,7 +125,7 @@
 
 ---
 
-#### 8. [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
+#### 10. [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
 
 **📅 Published:** Dec 03, 2026 00:00:00-0600  
 **✍️ Authors:** Anne Aarness - Chris Prall  
@@ -110,32 +136,6 @@
 
 - **✅ Solution:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated
 - **⏰ Timeline:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all ven
-
----
-
-#### 9. [Beyond the Container: Securing Kubernetes from Audit Logs to Runtime](https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/)
-
-**📅 Published:** Dec 03, 2026 00:00:00-0600  
-**✍️ Authors:** Travis Lowe - Bogdan Trufanda - Suraj Sahu  
-
-**📝 Summary:** This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection.
-
-**🔍 Detailed Analysis:**
-
-- **✅ Solution:** This post walks through an incident in a Kubernetes cluster to demonstrate the compounded value of pairing audit log visibility with Falcon sensor-based runtime protection
-
----
-
-#### 10. [How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale](https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/)
-
-**📅 Published:** Dec 02, 2026 00:00:00-0600  
-**✍️ Authors:** Viktor Losing - Yaron Cohen  
-
-**📝 Summary:** CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs
 
 ---
 

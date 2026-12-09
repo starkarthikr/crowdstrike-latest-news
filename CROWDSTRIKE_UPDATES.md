@@ -1,6 +1,6 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-08 17:55:21 UTC
+**Last Updated:** 2026-12-09 03:29:02 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
@@ -20,7 +20,35 @@
 
 ---
 
-#### 2. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
+#### 2. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+
+**📅 Published:** Dec 08, 2026 00:00:00-0600  
+**✍️ Authors:** Atul Tulshibagwale  
+
+**📝 Summary:** CrowdStrike spearheaded an industry-wide interoperability initiative with OpenID Foundation in partnership with Gartner.
+
+**🔍 Detailed Analysis:**
+
+- **⏰ Timeline:** lts are being presented at the Gartner IAM Summit 2026.
+
+---
+
+#### 3. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+
+**📅 Published:** Dec 08, 2026 00:00:00-0600  
+**✍️ Authors:** Falcon Exposure Management Team  
+
+**📝 Summary:** Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout
+- **✅ Solution:** Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout
+- **⏰ Timeline:** four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout.
+
+---
+
+#### 4. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -34,7 +62,7 @@
 
 ---
 
-#### 3. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
+#### 5. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Ryan Terry  
@@ -46,7 +74,7 @@
 
 ---
 
-#### 4. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
+#### 6. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
 
 **📅 Published:** Dec 04, 2026 00:00:00-0600  
 **✍️ Authors:** Bernard Beirne - Rona Kedmi  
@@ -59,7 +87,7 @@
 
 ---
 
-#### 5. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
+#### 7. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
 
 **📅 Published:** Dec 03, 2026 00:00:00-0600  
 **✍️ Authors:** Michael Devins  
@@ -71,7 +99,7 @@
 
 ---
 
-#### 6. [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
+#### 8. [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
 
 **📅 Published:** Dec 03, 2026 00:00:00-0600  
 **✍️ Authors:** Anne Aarness - Chris Prall  
@@ -85,7 +113,7 @@
 
 ---
 
-#### 7. [Beyond the Container: Securing Kubernetes from Audit Logs to Runtime](https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/)
+#### 9. [Beyond the Container: Securing Kubernetes from Audit Logs to Runtime](https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/)
 
 **📅 Published:** Dec 03, 2026 00:00:00-0600  
 **✍️ Authors:** Travis Lowe - Bogdan Trufanda - Suraj Sahu  
@@ -98,7 +126,7 @@
 
 ---
 
-#### 8. [How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale](https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/)
+#### 10. [How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale](https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/)
 
 **📅 Published:** Dec 02, 2026 00:00:00-0600  
 **✍️ Authors:** Viktor Losing - Yaron Cohen  
@@ -108,33 +136,6 @@
 **🔍 Detailed Analysis:**
 
 - **⚠️ Issue:** CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs
-
----
-
-#### 9. [CrowdStrike Secures AI Agents and the AWS Workloads Behind Them](https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/)
-
-**📅 Published:** Dec 01, 2026 00:00:00-0600  
-**✍️ Authors:** Brett Shaw  
-
-**📝 Summary:** New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes.
-
-**🔍 Detailed Analysis:**
-
-- **✅ Solution:** New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes
-
----
-
-#### 10. [Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/)
-
-**📅 Published:** Dec 01, 2026 00:00:00-0600  
-**✍️ Authors:** Vanessa Villa  
-
-**📝 Summary:** CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface
-- **✅ Solution:** CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface
 
 ---
 

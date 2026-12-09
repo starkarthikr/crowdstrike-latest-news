@@ -18,6 +18,40 @@
   },
   {
     "category": "main_blog",
+    "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+    "published": "Dec 08, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike spearheaded an industry-wide interoperability initiative with OpenID Foundation in partnership with Gartner.",
+    "authors": [
+      "Atul Tulshibagwale"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": null,
+      "cause": null,
+      "timeline": "lts are being presented at the Gartner IAM Summit 2026."
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+    "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+    "published": "Dec 08, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout.",
+    "authors": [
+      "Falcon Exposure Management Team"
+    ],
+    "analysis": {
+      "issue": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout",
+      "solution": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout",
+      "cause": null,
+      "timeline": "four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout."
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
     "published": "Dec 07, 2026 00:00:00-0600",
@@ -131,40 +165,6 @@
     "analysis": {
       "issue": "CrowdStrike SafeMind Decision Models, a fine-tuned LLM that reads a prompt once and returns a score without generating text, detects attacks faster and at lower cost than generative LLMs",
       "solution": null,
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
-    "published": "Dec 01, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes.",
-    "authors": [
-      "Brett Shaw"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": "New Falcon capabilities inspect AI agent interactions, detect agent tampering, bring Falcon detections into AWS security workflows, and deploy to EC2 and containers in minutes",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/",
-    "published": "Dec 01, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface.",
-    "authors": [
-      "Vanessa Villa"
-    ],
-    "analysis": {
-      "issue": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface",
-      "solution": "CrowdStrike announces the winners of its global AI security challenge and releases a report on the implications for the emerging AI agent attack surface",
       "cause": null,
       "timeline": null
     }

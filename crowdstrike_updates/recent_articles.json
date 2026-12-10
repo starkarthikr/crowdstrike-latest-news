@@ -35,6 +35,23 @@
   },
   {
     "category": "main_blog",
+    "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+    "published": "Dec 09, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available.",
+    "authors": [
+      "Counter Adversary Operations"
+    ],
+    "analysis": {
+      "issue": "Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available",
+      "solution": null,
+      "cause": null,
+      "timeline": "lmost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available."
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
     "published": "Dec 08, 2026 00:00:00-0600",
@@ -150,23 +167,6 @@
       "solution": null,
       "cause": null,
       "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
-    "published": "Dec 03, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated.",
-    "authors": [
-      "Anne Aarness - Chris Prall"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated",
-      "cause": null,
-      "timeline": "CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all ven"
     }
   }
 ]

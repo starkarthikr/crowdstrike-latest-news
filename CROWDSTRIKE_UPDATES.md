@@ -1,6 +1,6 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-09 20:17:39 UTC
+**Last Updated:** 2026-12-10 13:51:17 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
@@ -33,7 +33,21 @@
 
 ---
 
-#### 3. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+#### 3. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+
+**📅 Published:** Dec 09, 2026 00:00:00-0600  
+**✍️ Authors:** Counter Adversary Operations  
+
+**📝 Summary:** Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available
+- **⏰ Timeline:** lmost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available.
+
+---
+
+#### 4. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Chase Midler  
@@ -46,7 +60,7 @@
 
 ---
 
-#### 4. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+#### 5. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Atul Tulshibagwale  
@@ -59,7 +73,7 @@
 
 ---
 
-#### 5. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+#### 6. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Falcon Exposure Management Team  
@@ -74,7 +88,7 @@
 
 ---
 
-#### 6. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
+#### 7. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -88,7 +102,7 @@
 
 ---
 
-#### 7. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
+#### 8. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Ryan Terry  
@@ -100,7 +114,7 @@
 
 ---
 
-#### 8. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
+#### 9. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
 
 **📅 Published:** Dec 04, 2026 00:00:00-0600  
 **✍️ Authors:** Bernard Beirne - Rona Kedmi  
@@ -113,7 +127,7 @@
 
 ---
 
-#### 9. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
+#### 10. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
 
 **📅 Published:** Dec 03, 2026 00:00:00-0600  
 **✍️ Authors:** Michael Devins  
@@ -122,20 +136,6 @@
 
 **🔍 Detailed Analysis:**
 
-
----
-
-#### 10. [CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/)
-
-**📅 Published:** Dec 03, 2026 00:00:00-0600  
-**✍️ Authors:** Anne Aarness - Chris Prall  
-
-**📝 Summary:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated.
-
-**🔍 Detailed Analysis:**
-
-- **✅ Solution:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all vendors evaluated
-- **⏰ Timeline:** CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for Growth and Innovation among all ven
 
 ---
 

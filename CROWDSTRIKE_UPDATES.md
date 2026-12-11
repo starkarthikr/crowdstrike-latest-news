@@ -1,13 +1,39 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-10 13:51:17 UTC
+**Last Updated:** 2026-12-11 09:00:50 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+#### 1. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+
+**📅 Published:** Dec 10, 2026 00:00:00-0600  
+**✍️ Authors:** Donato Onofri - Paul Urian  
+
+**📝 Summary:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems
+- **✅ Solution:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems
+
+---
+
+#### 2. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+
+**📅 Published:** Dec 10, 2026 00:00:00-0600  
+**✍️ Authors:** Counter Adversary Operations  
+
+**📝 Summary:** VAPOR PANDA has continued their global campaign, compromising new targets, deploying new techniques, and re-engaging previously targeted victims.
+
+**🔍 Detailed Analysis:**
+
+
+---
+
+#### 3. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** JJ Cranford  
@@ -20,7 +46,7 @@
 
 ---
 
-#### 2. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+#### 4. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Thuy Nguyen  
@@ -33,7 +59,7 @@
 
 ---
 
-#### 3. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+#### 5. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -47,7 +73,7 @@
 
 ---
 
-#### 4. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+#### 6. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Chase Midler  
@@ -60,7 +86,7 @@
 
 ---
 
-#### 5. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+#### 7. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Atul Tulshibagwale  
@@ -73,7 +99,7 @@
 
 ---
 
-#### 6. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+#### 8. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Falcon Exposure Management Team  
@@ -88,7 +114,7 @@
 
 ---
 
-#### 7. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
+#### 9. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -102,37 +128,12 @@
 
 ---
 
-#### 8. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
+#### 10. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Ryan Terry  
 
 **📝 Summary:** SGNL's continuous authorization technology is integrated into the Falcon platform, powering expanded modern privileged access and the upcoming Agentic Identity Provider.
-
-**🔍 Detailed Analysis:**
-
-
----
-
-#### 9. [Falcon Exposure Management Introduces Compensating Control Awareness](https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/)
-
-**📅 Published:** Dec 04, 2026 00:00:00-0600  
-**✍️ Authors:** Bernard Beirne - Rona Kedmi  
-
-**📝 Summary:** Falcon Exposure Management brings compensating control awareness into the vulnerability prioritization workflow so teams can address their most critical issues.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** Falcon Exposure Management brings compensating control awareness into the vulnerability prioritization workflow so teams can address their most critical issues
-
----
-
-#### 10. [Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
-
-**📅 Published:** Dec 03, 2026 00:00:00-0600  
-**✍️ Authors:** Michael Devins  
-
-**📝 Summary:** Falcon for IT helps organizations discover cryptographic exposure, assess post-quantum readiness, and operationalize cryptographic change at scale.
 
 **🔍 Detailed Analysis:**
 

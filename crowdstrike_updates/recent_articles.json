@@ -1,6 +1,40 @@
 [
   {
     "category": "main_blog",
+    "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+    "published": "Dec 10, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems.",
+    "authors": [
+      "Donato Onofri - Paul Urian"
+    ],
+    "analysis": {
+      "issue": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems",
+      "solution": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign",
+    "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+    "published": "Dec 10, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "VAPOR PANDA has continued their global campaign, compromising new targets, deploying new techniques, and re-engaging previously targeted victims.",
+    "authors": [
+      "Counter Adversary Operations"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": null,
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
     "published": "Dec 09, 2026 00:00:00-0600",
@@ -127,40 +161,6 @@
     "ai_summary": "SGNL's continuous authorization technology is integrated into the Falcon platform, powering expanded modern privileged access and the upcoming Agentic Identity Provider.",
     "authors": [
       "Ryan Terry"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": null,
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
-    "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-    "published": "Dec 04, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "Falcon Exposure Management brings compensating control awareness into the vulnerability prioritization workflow so teams can address their most critical issues.",
-    "authors": [
-      "Bernard Beirne - Rona Kedmi"
-    ],
-    "analysis": {
-      "issue": "Falcon Exposure Management brings compensating control awareness into the vulnerability prioritization workflow so teams can address their most critical issues",
-      "solution": null,
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
-    "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
-    "published": "Dec 03, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "Falcon for IT helps organizations discover cryptographic exposure, assess post-quantum readiness, and operationalize cryptographic change at scale.",
-    "authors": [
-      "Michael Devins"
     ],
     "analysis": {
       "issue": null,

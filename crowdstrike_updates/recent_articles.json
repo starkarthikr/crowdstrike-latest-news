@@ -1,17 +1,17 @@
 [
   {
     "category": "main_blog",
-    "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-    "published": "Dec 10, 2026 00:00:00-0600",
+    "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+    "published": "Dec 14, 2026 00:00:00-0800",
     "summary": "",
-    "ai_summary": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems.",
+    "ai_summary": "This blog post explains what NemesIIS is, who is affected, the details of Falcon platform coverage, and how to keep up with the latest changes.",
     "authors": [
-      "Donato Onofri - Paul Urian"
+      "CrowdStrike"
     ],
     "analysis": {
-      "issue": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems",
-      "solution": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems",
+      "issue": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+      "solution": null,
       "cause": null,
       "timeline": null
     }
@@ -29,6 +29,23 @@
     "analysis": {
       "issue": null,
       "solution": null,
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
+    "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+    "published": "Dec 10, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems.",
+    "authors": [
+      "Donato Onofri - Paul Urian"
+    ],
+    "analysis": {
+      "issue": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems",
+      "solution": "CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems",
       "cause": null,
       "timeline": null
     }
@@ -148,23 +165,6 @@
     "analysis": {
       "issue": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS",
       "solution": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS",
-      "cause": null,
-      "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
-    "published": "Dec 07, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "SGNL's continuous authorization technology is integrated into the Falcon platform, powering expanded modern privileged access and the upcoming Agentic Identity Provider.",
-    "authors": [
-      "Ryan Terry"
-    ],
-    "analysis": {
-      "issue": null,
-      "solution": null,
       "cause": null,
       "timeline": null
     }

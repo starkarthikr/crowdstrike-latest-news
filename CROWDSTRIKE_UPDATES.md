@@ -1,23 +1,22 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-14 07:31:02 UTC
+**Last Updated:** 2026-12-15 09:49:07 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+#### 1. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
-**📅 Published:** Dec 10, 2026 00:00:00-0600  
-**✍️ Authors:** Donato Onofri - Paul Urian  
+**📅 Published:** Dec 14, 2026 00:00:00-0800  
+**✍️ Authors:** CrowdStrike  
 
-**📝 Summary:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems.
+**📝 Summary:** This blog post explains what NemesIIS is, who is affected, the details of Falcon platform coverage, and how to keep up with the latest changes.
 
 **🔍 Detailed Analysis:**
 
-- **⚠️ Issue:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems
-- **✅ Solution:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems
+- **⚠️ Issue:** How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)
 
 ---
 
@@ -33,7 +32,21 @@
 
 ---
 
-#### 3. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+#### 3. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+
+**📅 Published:** Dec 10, 2026 00:00:00-0600  
+**✍️ Authors:** Donato Onofri - Paul Urian  
+
+**📝 Summary:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems
+- **✅ Solution:** CrowdStrike research reveals how agentic AI systems like OpenClaw exploit a core security vulnerability in conventional security systems
+
+---
+
+#### 4. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** JJ Cranford  
@@ -46,7 +59,7 @@
 
 ---
 
-#### 4. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+#### 5. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Thuy Nguyen  
@@ -59,7 +72,7 @@
 
 ---
 
-#### 5. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+#### 6. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -73,7 +86,7 @@
 
 ---
 
-#### 6. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+#### 7. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Chase Midler  
@@ -86,7 +99,7 @@
 
 ---
 
-#### 7. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+#### 8. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Atul Tulshibagwale  
@@ -99,7 +112,7 @@
 
 ---
 
-#### 8. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
+#### 9. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Falcon Exposure Management Team  
@@ -114,7 +127,7 @@
 
 ---
 
-#### 9. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
+#### 10. [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 
 **📅 Published:** Dec 07, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -125,18 +138,6 @@
 
 - **⚠️ Issue:** CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS
 - **✅ Solution:** CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS
-
----
-
-#### 10. [CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity](https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/)
-
-**📅 Published:** Dec 07, 2026 00:00:00-0600  
-**✍️ Authors:** Ryan Terry  
-
-**📝 Summary:** SGNL's continuous authorization technology is integrated into the Falcon platform, powering expanded modern privileged access and the upcoming Agentic Identity Provider.
-
-**🔍 Detailed Analysis:**
-
 
 ---
 

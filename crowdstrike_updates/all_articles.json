@@ -1,6 +1,23 @@
 [
   {
     "category": "main_blog",
+    "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+    "published": "Dec 15, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "How the Falcon platform supports federal logging modernization, threat detection, and investigative readiness.",
+    "authors": [
+      "Karan Sondhi"
+    ],
+    "analysis": {
+      "issue": "How the Falcon platform supports federal logging modernization, threat detection, and investigative readiness",
+      "solution": "How the Falcon platform supports federal logging modernization, threat detection, and investigative readiness",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
     "published": "Dec 14, 2026 00:00:00-0800",
@@ -150,23 +167,6 @@
       "solution": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout",
       "cause": null,
       "timeline": "four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout."
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-    "published": "Dec 07, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS.",
-    "authors": [
-      "Counter Adversary Operations"
-    ],
-    "analysis": {
-      "issue": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS",
-      "solution": "CrowdStrike observed a threat actor using LLM assistance across three successive compromises of open-source single sign-on solution Apereo CAS",
-      "cause": null,
-      "timeline": null
     }
   }
 ]

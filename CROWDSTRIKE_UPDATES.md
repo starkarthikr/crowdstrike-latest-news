@@ -1,13 +1,27 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-18 21:43:36 UTC
+**Last Updated:** 2026-12-19 04:34:10 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+#### 1. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+
+**📅 Published:** Dec 18, 2026 00:00:00-0600  
+**✍️ Authors:** Michael Devins  
+
+**📝 Summary:** With Falcon Guardian and CrowdStrike MCP, practitioners can use AI assistants to explore AI agent activity, investigate security alerts, and trace suspicious behavior.
+
+**🔍 Detailed Analysis:**
+
+- **⚠️ Issue:** Investigate AI Threats with Falcon Guardian and CrowdStrike MCP
+- **✅ Solution:** With Falcon Guardian and CrowdStrike MCP, practitioners can use AI assistants to explore AI agent activity, investigate security alerts, and trace suspicious behavior
+
+---
+
+#### 2. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **📅 Published:** Dec 15, 2026 00:00:00-0600  
 **✍️ Authors:** Karan Sondhi  
@@ -21,7 +35,7 @@
 
 ---
 
-#### 2. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+#### 3. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **📅 Published:** Dec 14, 2026 00:00:00-0800  
 **✍️ Authors:** CrowdStrike  
@@ -34,7 +48,7 @@
 
 ---
 
-#### 3. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+#### 4. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **📅 Published:** Dec 10, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -46,7 +60,7 @@
 
 ---
 
-#### 4. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+#### 5. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **📅 Published:** Dec 10, 2026 00:00:00-0600  
 **✍️ Authors:** Donato Onofri - Paul Urian  
@@ -60,7 +74,7 @@
 
 ---
 
-#### 5. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+#### 6. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** JJ Cranford  
@@ -73,7 +87,7 @@
 
 ---
 
-#### 6. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+#### 7. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Thuy Nguyen  
@@ -86,7 +100,7 @@
 
 ---
 
-#### 7. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+#### 8. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -100,7 +114,7 @@
 
 ---
 
-#### 8. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+#### 9. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Chase Midler  
@@ -113,7 +127,7 @@
 
 ---
 
-#### 9. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
+#### 10. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Atul Tulshibagwale  
@@ -123,21 +137,6 @@
 **🔍 Detailed Analysis:**
 
 - **⏰ Timeline:** lts are being presented at the Gartner IAM Summit 2026.
-
----
-
-#### 10. [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
-
-**📅 Published:** Dec 08, 2026 00:00:00-0600  
-**✍️ Authors:** Falcon Exposure Management Team  
-
-**📝 Summary:** Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout.
-
-**🔍 Detailed Analysis:**
-
-- **⚠️ Issue:** Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout
-- **✅ Solution:** Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout
-- **⏰ Timeline:** four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout.
 
 ---
 

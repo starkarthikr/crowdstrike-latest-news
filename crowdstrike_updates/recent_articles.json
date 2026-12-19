@@ -1,6 +1,23 @@
 [
   {
     "category": "main_blog",
+    "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+    "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+    "published": "Dec 18, 2026 00:00:00-0600",
+    "summary": "",
+    "ai_summary": "With Falcon Guardian and CrowdStrike MCP, practitioners can use AI assistants to explore AI agent activity, investigate security alerts, and trace suspicious behavior.",
+    "authors": [
+      "Michael Devins"
+    ],
+    "analysis": {
+      "issue": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "solution": "With Falcon Guardian and CrowdStrike MCP, practitioners can use AI assistants to explore AI agent activity, investigate security alerts, and trace suspicious behavior",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
     "published": "Dec 15, 2026 00:00:00-0600",
@@ -150,23 +167,6 @@
       "solution": null,
       "cause": null,
       "timeline": "lts are being presented at the Gartner IAM Summit 2026."
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
-    "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
-    "published": "Dec 08, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout.",
-    "authors": [
-      "Falcon Exposure Management Team"
-    ],
-    "analysis": {
-      "issue": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout",
-      "solution": "Microsoft has released security updates for 1,314 vulnerabilities, including four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout",
-      "cause": null,
-      "timeline": "four zero-days and 105 critical, in its December 2026 Patch Tuesday rollout."
     }
   }
 ]

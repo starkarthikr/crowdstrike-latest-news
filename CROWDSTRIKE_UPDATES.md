@@ -1,13 +1,26 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-24 05:30:46 UTC
+**Last Updated:** 2026-12-24 13:31:11 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+#### 1. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
+
+**📅 Published:** Dec 23, 2026 00:00:00-0500  
+**✍️ Authors:** Atul Tulshibagwale  
+
+**📝 Summary:** Organizations must implement zero standing privilege in order to restrict permissions across old identities so they are no longer useful to adversaries.
+
+**🔍 Detailed Analysis:**
+
+- **✅ Solution:** Organizations must implement zero standing privilege in order to restrict permissions across old identities so they are no longer useful to adversaries
+
+---
+
+#### 2. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 
 **📅 Published:** Dec 18, 2026 00:00:00-0600  
 **✍️ Authors:** Michael Devins  
@@ -21,7 +34,7 @@
 
 ---
 
-#### 2. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+#### 3. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **📅 Published:** Dec 15, 2026 00:00:00-0600  
 **✍️ Authors:** Karan Sondhi  
@@ -35,7 +48,7 @@
 
 ---
 
-#### 3. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+#### 4. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **📅 Published:** Dec 14, 2026 00:00:00-0800  
 **✍️ Authors:** CrowdStrike  
@@ -48,7 +61,7 @@
 
 ---
 
-#### 4. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+#### 5. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **📅 Published:** Dec 10, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -60,7 +73,7 @@
 
 ---
 
-#### 5. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+#### 6. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **📅 Published:** Dec 10, 2026 00:00:00-0600  
 **✍️ Authors:** Donato Onofri - Paul Urian  
@@ -74,7 +87,7 @@
 
 ---
 
-#### 6. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+#### 7. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** JJ Cranford  
@@ -87,7 +100,7 @@
 
 ---
 
-#### 7. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+#### 8. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Thuy Nguyen  
@@ -100,7 +113,7 @@
 
 ---
 
-#### 8. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+#### 9. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -114,7 +127,7 @@
 
 ---
 
-#### 9. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
+#### 10. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 
 **📅 Published:** Dec 08, 2026 00:00:00-0600  
 **✍️ Authors:** Chase Midler  
@@ -124,19 +137,6 @@
 **🔍 Detailed Analysis:**
 
 - **✅ Solution:** CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university secu
-
----
-
-#### 10. [CrowdStrike Advances Open Standards for AI Agent Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/)
-
-**📅 Published:** Dec 08, 2026 00:00:00-0600  
-**✍️ Authors:** Atul Tulshibagwale  
-
-**📝 Summary:** CrowdStrike spearheaded an industry-wide interoperability initiative with OpenID Foundation in partnership with Gartner.
-
-**🔍 Detailed Analysis:**
-
-- **⏰ Timeline:** lts are being presented at the Gartner IAM Summit 2026.
 
 ---
 

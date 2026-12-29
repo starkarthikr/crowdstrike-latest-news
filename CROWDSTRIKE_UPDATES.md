@@ -1,13 +1,26 @@
 # 🛡️ CrowdStrike Latest Updates
 
-**Last Updated:** 2026-12-28 15:57:18 UTC
+**Last Updated:** 2026-12-29 01:37:29 UTC
 
 ## 📰 Recent Articles (Last 7 Days)
 
 
 ### Main Blog
 
-#### 1. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
+#### 1. [CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management](https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/)
+
+**📅 Published:** Dec 28, 2026 00:00:00-0500  
+**✍️ Authors:** Falcon Exposure Management Team  
+
+**📝 Summary:** These recognitions reinforce CrowdStrike’s approach to proactive security in the frontier AI era.
+
+**🔍 Detailed Analysis:**
+
+- **✅ Solution:** These recognitions reinforce CrowdStrike’s approach to proactive security in the frontier AI era
+
+---
+
+#### 2. [ARTEX Has Called In Your Access Debt](https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/)
 
 **📅 Published:** Dec 23, 2026 00:00:00-0500  
 **✍️ Authors:** Atul Tulshibagwale  
@@ -20,7 +33,7 @@
 
 ---
 
-#### 2. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
+#### 3. [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 
 **📅 Published:** Dec 18, 2026 00:00:00-0600  
 **✍️ Authors:** Michael Devins  
@@ -34,7 +47,7 @@
 
 ---
 
-#### 3. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+#### 4. [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 
 **📅 Published:** Dec 15, 2026 00:00:00-0600  
 **✍️ Authors:** Karan Sondhi  
@@ -48,7 +61,7 @@
 
 ---
 
-#### 4. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+#### 5. [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
 
 **📅 Published:** Dec 14, 2026 00:00:00-0800  
 **✍️ Authors:** CrowdStrike  
@@ -61,7 +74,7 @@
 
 ---
 
-#### 5. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
+#### 6. [New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 
 **📅 Published:** Dec 10, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -73,7 +86,7 @@
 
 ---
 
-#### 6. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
+#### 7. [CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 
 **📅 Published:** Dec 10, 2026 00:00:00-0600  
 **✍️ Authors:** Donato Onofri - Paul Urian  
@@ -87,7 +100,7 @@
 
 ---
 
-#### 7. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
+#### 8. [CrowdStrike Named a Market Shaper in the Gartner&reg; Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** JJ Cranford  
@@ -100,7 +113,7 @@
 
 ---
 
-#### 8. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
+#### 9. [The Rise of ARTEX: How Security Leaders Must Respond](https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Thuy Nguyen  
@@ -113,7 +126,7 @@
 
 ---
 
-#### 9. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
+#### 10. [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 
 **📅 Published:** Dec 09, 2026 00:00:00-0600  
 **✍️ Authors:** Counter Adversary Operations  
@@ -124,19 +137,6 @@
 
 - **⚠️ Issue:** Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available
 - **⏰ Timeline:** lmost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available.
-
----
-
-#### 10. [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
-
-**📅 Published:** Dec 08, 2026 00:00:00-0600  
-**✍️ Authors:** Chase Midler  
-
-**📝 Summary:** CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes.
-
-**🔍 Detailed Analysis:**
-
-- **✅ Solution:** CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university secu
 
 ---
 

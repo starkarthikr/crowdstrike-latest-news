@@ -1,6 +1,23 @@
 [
   {
     "category": "main_blog",
+    "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
+    "link": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+    "published": "Dec 30, 2026 00:00:00-0800",
+    "summary": "",
+    "ai_summary": "As adversaries use agentic offensive frameworks to increase speed, volume, and persistence, the Falcon platform provides defenders with tools to prevent and respond.",
+    "authors": [
+      "Anthony Roman - Sujay Doshi - Suraj Sahu - Alex Smith - Rajat Luthra"
+    ],
+    "analysis": {
+      "issue": null,
+      "solution": "As adversaries use agentic offensive frameworks to increase speed, volume, and persistence, the Falcon platform provides defenders with tools to prevent and respond",
+      "cause": null,
+      "timeline": null
+    }
+  },
+  {
+    "category": "main_blog",
     "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for Exposure Management",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
     "published": "Dec 28, 2026 00:00:00-0500",
@@ -150,23 +167,6 @@
       "solution": "A new white paper explains how defenders must respond",
       "cause": null,
       "timeline": null
-    }
-  },
-  {
-    "category": "main_blog",
-    "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
-    "published": "Dec 09, 2026 00:00:00-0600",
-    "summary": "",
-    "ai_summary": "Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available.",
-    "authors": [
-      "Counter Adversary Operations"
-    ],
-    "analysis": {
-      "issue": "Multiple actors will almost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available",
-      "solution": null,
-      "cause": null,
-      "timeline": "lmost certainly continue exploiting NemesIIS (CVE-2026-142748) as exploitation is trivial and technical details are publicly available."
     }
   }
 ]
